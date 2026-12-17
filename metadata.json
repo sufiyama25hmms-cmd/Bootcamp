@@ -1,0 +1,8 @@
+{
+  "name": "LoadLink",
+  "description": "One contact for coordinating your business transport in Panvel, Rasayani and Khopoli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

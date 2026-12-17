@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Montserrat", Arial, sans-serif;
+  --font-sans: "Inter", Arial, sans-serif;
+  --color-navy: #0F172A;
+  --color-emerald-signal: #10B981;
+  --color-amber-notice: #F59E0B;
+}
+
+@layer base {
+  html {
+    font-family: "Inter", Arial, sans-serif;
+    color: #0F172A;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: "Montserrat", Arial, sans-serif;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
